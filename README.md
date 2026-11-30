@@ -30,3 +30,4 @@ https://www.petaiworkshop.cn
 ### 图片编辑
 ![图片编辑](assets/image-editor.png)
 
+客户端下载地址：https://www.petaiworkshop.cn/download.html
